@@ -5,6 +5,7 @@ import ReviewSection from "@/components/home/Reviewsection";
 import StatsSection from "@/components/home/Statssection";
 import WhyChooseUs from "@/components/home/Whychooseus";
 import React from "react";
+import CheckoutPage from "./checkout/page";
 
 export default function Homepage() {
   return (
@@ -15,6 +16,7 @@ export default function Homepage() {
       <WhyChooseUs />
       <StatsSection />
       <ReviewSection />
+      <CheckoutPage />
     </div>
   );
 }
